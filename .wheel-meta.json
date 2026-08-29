@@ -1,0 +1,19 @@
+{
+  "wheel_id": 195,
+  "structure": "umbrella",
+  "slug": "financebrokerwollongong-104",
+  "project": "finance-broker-wollongong-comparison-21525040d6370bf3b3734cb2d8",
+  "parent_t1_ref": "financebrokerwollongong-152",
+  "node_role": "feeder",
+  "money_target": "financebrokerwollongong.com.au",
+  "primary_kw": "finance broker wollongong comparison",
+  "intended_url": "https://sites-26.gitlab.io/finance-broker-wollongong-comparison-21525040d6370bf3b3734cb2d8/",
+  "writeback_nonce": "9e9aec0036b2c124",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/finance-broker-wollongong-d542dc843e93f030b32a38dc948d0577efbd4/",
+      "anchor": "finance broker wollongong",
+      "rel": "follow"
+    }
+  ]
+}
