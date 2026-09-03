@@ -7,11 +7,11 @@
   "node_role": "feeder",
   "money_target": "financebrokerwollongong.com.au",
   "primary_kw": "finance broker wollongong comparison",
-  "intended_url": "https://sites-26.gitlab.io/finance-broker-wollongong-comparison-21525040d6370bf3b3734cb2d8/",
-  "writeback_nonce": "9e9aec0036b2c124",
+  "intended_url": "http://finance-broker-wollongong-comparison-21525040d6370bf3b3734cb2d8.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "writeback_nonce": "7697f8ee17ec1ea8",
   "links": [
     {
-      "target_url": "https://sites-e470-2.web.app/finance-broker-wollongong-d542dc843e93f030b32a38dc948d0577efbd4/",
+      "target_url": "https://sitesau.github.io/financebrokerwollongong-152/",
       "anchor": "finance broker wollongong",
       "rel": "follow"
     }
